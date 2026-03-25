@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kripto Takip Paneli</title>
+    <style>
+        /* CSS Tasarımı */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 350px;
+        }
+        h1 { color: #333; margin-bottom: 1.5rem; font-size: 1.5rem; }
+        .crypto-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            background: #fafafa;
+            border-left: 5px solid #ddd;
+            font-weight: bold;
+        }
+        /* Bonus Renk Koşulları */
+        .high { border-left-color: #2ecc71; color: #27ae60; } /* Yeşil */
+        .low { border-left-color: #e74c3c; color: #c0392b; }  /* Kırmızı */
+        
+        button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            border: none;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover { background-color: #2980b9; }
+        button:disabled { background-color: #ccc; }
+        .loading { font-style: italic; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1> Fiyat Takipçisi</h1>
+        <div id="crypto-list">
+            <p class="loading">Veriler yükleniyor...</p>
+        </div>
+        <button id="refresh-btn">Verileri Güncelle</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
